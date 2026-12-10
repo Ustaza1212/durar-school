@@ -3,13 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
-  },
-  "dependencies": {
-    "next": "latest",
-    "react": "latest",
-    "react-dom": "latest"
+    "dev": "python3 -m http.server 3000",
+    "start": "python3 -m http.server 3000",
+    "check": "node scripts/check.js"
   }
 }
