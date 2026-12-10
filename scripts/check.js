@@ -1,0 +1,1 @@
+const fs=require('fs');for(const file of ['index.html','admin.html','css/style.css','js/app.js','js/admin.js','package.json','vercel.json']){if(!fs.existsSync(file)){console.error('Missing:',file);process.exit(1)}}console.log('Static files OK');
